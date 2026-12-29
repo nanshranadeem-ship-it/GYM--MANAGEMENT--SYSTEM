@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Contact | IronCore Fitness{% endblock %}
+{% block content %}
+<section class="page-banner"><p class="eyebrow">GET IN TOUCH</p><h1>CONTACT <span>US</span></h1><p>Have a question? Send our team a message.</p></section>
+<section class="section form-section">
+  <form class="form-card" method="POST">
+    <label for="name">Your name</label><input id="name" name="name" required>
+    <label for="email">Email address</label><input id="email" name="email" type="email" required>
+    <label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+    <button class="button" type="submit">Send Message</button>
+  </form>
+  <aside class="contact-info"><h2>Visit IronCore</h2><p><strong>Email:</strong> info@ironcore.example</p><p><strong>Hours:</strong> Monday–Saturday, 6 AM–10 PM</p><p><strong>Address:</strong> Add your gym address here.</p></aside>
+</section>
+{% endblock %}

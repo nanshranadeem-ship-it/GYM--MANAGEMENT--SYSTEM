@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}About | IronCore Fitness{% endblock %}
+{% block content %}
+<section class="page-banner"><p class="eyebrow">OUR STORY</p><h1>ABOUT <span>IRONCORE</span></h1><p>More than a gym: a place to build healthy habits and confidence.</p></section>
+<section class="section two-column">
+  <div><p class="eyebrow">OUR FACILITIES</p><h2>Space to train your way.</h2><p>Our gym is designed for a welcoming and practical workout experience, with areas for cardio, strength, and group activities.</p>
+    <ul class="feature-list">{% for facility in facilities %}<li>{{ facility }}</li>{% endfor %}</ul>
+  </div>
+  <div class="dark-panel"><p class="eyebrow">OUR TEAM</p><h2>Here to support you.</h2>{% for person in team %}<div class="team-row"><strong>{{ person.name }}</strong><span>{{ person.role }}</span></div>{% endfor %}</div>
+</section>
+{% endblock %}

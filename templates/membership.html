@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Membership | IronCore Fitness{% endblock %}
+{% block content %}
+<section class="page-banner"><p class="eyebrow">MEMBERSHIP</p><h1>CHOOSE YOUR <span>PLAN</span></h1><p>Simple options for different training needs.</p></section>
+<section class="section"><div class="cards plan-cards">
+{% for plan in plans %}
+  <article class="card plan-card">
+    <p class="eyebrow">PLAN 0{{ loop.index }}</p><h2>{{ plan.name }}</h2><p class="price">{{ plan.price }}</p>
+    <ul class="feature-list">{% for feature in plan.features %}<li>{{ feature }}</li>{% endfor %}</ul>
+    <a class="button button-outline" href="{{ url_for('contact') }}">Ask About This Plan</a>
+  </article>
+{% endfor %}
+</div></section>
+{% endblock %}
